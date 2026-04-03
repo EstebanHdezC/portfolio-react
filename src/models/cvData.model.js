@@ -1,3 +1,5 @@
+import profilePhoto from '../assets/profile.jpg';
+
 export const getCVData = async () => {
   // Simulando llamada a API
   return {
@@ -7,7 +9,7 @@ export const getCVData = async () => {
       bio: "Full-stack software developer focused on building scalable web and mobile applications, combining robust backend systems, modern frontend technologies, and cloud deployment. Hands-on experience developing and deploying a complete management system using ASP.NET Core, PostgreSQL, React, Flutter, and AWS.",
       email: "esfer170@gmail.com",
       location: "Mérida, Yucatán, Mexico",
-      photo: "/profile.jpg",
+      photo: profilePhoto,
       social: {
         linkedin: "linkedin.com/in/esteban-fernando-hernández-castro",
         github: "github.com/EstebanHdezC"
